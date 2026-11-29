@@ -1524,6 +1524,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [Ask Tarot Cards](https://chatgpt.com/apps/ask-tarot-cards/asdk_app_69fde861d3988191a7157df33544f855) - Tarot card readings. *Use case: Draw and interpret tarot cards for a reading on a question.*
 - [Astro Scope: Astrology](https://chatgpt.com/apps/astro-scope-astrology) - Birth-chart and horoscope readings in chat. *Use case: Birth Chart, Horoscope AI.*
 - [Astro Scope: Tarot](https://chatgpt.com/apps/astro-scope-tarot) - Daily 3-card tarot pulls in chat. *Use case: Daily 3-card tarot reading.*
+- [Astrodai](https://chatgpt.com/plugins/plugin_asdk_app_6aeb892ffa808191b53c75f44ec28cb5) - Vedic astrology from real calculations. *Use case: Get your Vedic birth chart, current dasha (life chapter), one life area, birth-time sensitivity or a day's panchang, calculated with Swiss Ephemeris and checked against JHora.*
 - [Astrologic](https://chatgpt.com/apps/astrologic/asdk_app_6944733e4ddc8191bd617f781ff93d51) - Birth charts and horoscopes. *Use case: Generate your natal birth chart and read a personalized daily horoscope.*
 - [Breethe Meditations Made 4 You](https://breethe.com) - Personalized meditation, sleep, and hypnotherapy app. *Use case: AI-generated meditation tracks, sleep stories, hypnotherapy sessions for stress and insomnia.*
 - [Catholic Index](https://chatgpt.com/apps/catholic-index) - Find Mass times and churches. *Use case: Locating Catholic churches and Mass schedules by location.*
